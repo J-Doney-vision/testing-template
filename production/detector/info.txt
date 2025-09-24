@@ -1,0 +1,1 @@
+all detector of the model such as onnx and pytorch

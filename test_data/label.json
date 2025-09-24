@@ -1,0 +1,10 @@
+{
+    "img_1.jpg": {
+        "labels": ["object1", "object2"],
+        "bboxes": [[10, 10, 50, 50], [100, 100, 150, 150]]
+    },
+    "img_2.jpg": {
+        "labels": ["object3"],
+        "bboxes": [[20, 20, 60, 60]]
+    }
+}

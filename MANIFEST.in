@@ -1,0 +1,4 @@
+include README.md 
+include production/weights/*.onnx
+include production/configs/*.yaml
+recursive-include test_data *

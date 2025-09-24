@@ -1,0 +1,9 @@
+general_config:
+  threshold: 0.5  # e.g., confidence threshold
+  batch_size_limit: 32  # Maximum allowed batch size for inference
+  enable_postprocess: true  # Flag to enable post-processing
+  warmup_images: 10  # Number of dummy images for warmup (0 to disable)
+model_config:
+  model_path: weights/weight.onnx
+  input_size: [224, 224]  # e.g., for resizing input images
+  device: gpu

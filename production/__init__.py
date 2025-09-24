@@ -1,0 +1,1 @@
+from .vers import __version__
